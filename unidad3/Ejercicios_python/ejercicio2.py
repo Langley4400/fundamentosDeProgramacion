@@ -7,3 +7,17 @@ monto. | descuento.|  total.
 1000   | 100       |  900
 999    | 99        |  899
 '''
+
+
+compra = float(input("Ingresa el total de la compra: "))
+
+if compra >= 1000:
+    descuento = compra * 0.10
+    total = compra - descuento
+else:
+    descuento = 0
+    total = compra
+
+print("Monto de compra:", compra)
+print("Descuento:", descuento)
+print("Total a pagar:", total)
