@@ -9,8 +9,7 @@ class Mascota:
         self.edad = edad
 
     def presentarse(self):
-        print("Soy", self.nombre, "un", self.especie,
-              "de", self.edad, "años")
+        print("Soy", self.nombre, "un", self.especie, "de", self.edad, "años")
 
     def cumplir_anios(self):
         self.edad = self.edad + 1
