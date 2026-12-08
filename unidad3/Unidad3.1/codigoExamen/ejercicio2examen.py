@@ -15,6 +15,7 @@ class Producto:
             total = self.precio * cantidad
             self.piezas = self.piezas - cantidad
             print("Total de venta:", total)
+            print("Piezas restantes:", self.piezas)
         else:
             print("No hay suficientes")
 
