@@ -92,50 +92,7 @@ cocinero1.cocinar()
 cajero1.presentarse()
 cajero1.cobrar(250)
 
-'''EJERCICIO 4 BOLETOS DE CINE'''
 
-from abc import ABC, abstractmethod
-
-class Boleto(ABC):
-    def __init__(self, pelicula):
-        self.pelicula = pelicula
-
-    @abstractmethod
-    def precio(self):
-        pass
-
-
-class General(Boleto):
-    def precio(self):
-        return 80
-
-
-class Estudiante(Boleto):
-    def precio(self):
-        return 50
-
-
-class VIP(Boleto):
-    def precio(self):
-        return 150
-
-
-boleto1 = General("Cars")
-boleto2 = Estudiante("Cars")
-boleto3 = VIP("Cars")
-
-print("General:", boleto1.precio())
-print("Estudiante:", boleto2.precio())
-print("VIP:", boleto3.precio())
-
-total = boleto1.precio() + boleto2.precio() + boleto3.precio()
-
-print("Total:", total)
-
-try:
-    boleto4 = Boleto("Cars")
-except TypeError:
-    print("No se puede crear un boleto generico")
 
 '''EJERCICIO 5.PRESTAMO DE LIBRO'''
 
