@@ -27,11 +27,11 @@ class Cajero(Empleado):
         print(self.nombre, "cobra", monto)
 
 
-cocinero1 = Cocinero("Luis", 12000, "chilaquiles")
-cajero1 = Cajero("Ana", 10000, 2)
+cocinero1 = Cocinero("Luis", "$12,000", "chilaquiles")
+cajero1 = Cajero("Ana", "$10,000", 2)
 
 cocinero1.presentarse()
 cocinero1.cocinar()
 
 cajero1.presentarse()
-cajero1.cobrar(250)
+cajero1.cobrar("$250")
