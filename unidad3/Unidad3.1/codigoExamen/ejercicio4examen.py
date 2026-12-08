@@ -1,5 +1,4 @@
 '''EJERCICIO 4 BOLETOS DE CINE'''
-import math 
 
 pelicula = "Shrek"
 
@@ -15,3 +14,5 @@ print("Precio boleto VIP: $", vip)
 total = general + estudiante + vip
 
 print("Total: $", total)
+
+'''agregar para el miercoles las peliculas y los boletos como objeto y el toma de decision para el usuario para que elija la pelicula y el tipo de boleto y que le muestre el total a pagar'''
